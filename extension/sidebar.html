@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="sidebar.css" />
+    <title>AI Companion</title>
+  </head>
+  <body>
+    <div class="sidebar">
+      <header>
+        <span class="pulse"></span>
+        <div>
+          <h1>AI Companion</h1>
+          <p>Persistent focus ally</p>
+        </div>
+      </header>
+
+      <section class="goal">
+        <label for="goal-input">Session goal</label>
+        <input id="goal-input" placeholder="Ship the client summary" />
+      </section>
+
+      <section class="chat">
+        <div class="messages" id="messages"></div>
+        <form id="chat-form">
+          <input id="chat-input" placeholder="Ask me anything..." />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+
+      <section class="insights">
+        <h2>Live graph signals</h2>
+        <ul id="graph-list"></ul>
+      </section>
+
+      <section class="checkin">
+        <h2>Focus check-in</h2>
+        <p id="checkin-text"></p>
+        <button id="checkin-button">Schedule a gentle nudge</button>
+      </section>
+    </div>
+
+    <script src="sidebar.js"></script>
+  </body>
+</html>
